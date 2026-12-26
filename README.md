@@ -2,12 +2,26 @@
 
 Associate Software Engineer at Inventyv Software Services. I work on Rust backend services, data pipelines and storage synchronisation.
 
-## What I work on
-- **Backend services:** Rust, Axum, Tokio, Node.js, gRPC, REST
-- **Data sync:** multi-threaded producers and consumers for TiKV to Elasticsearch replication
-- **Data processing:** CSV pipelines over millions of records with Polars and Apache Arrow
-- **Migrations:** moving Java and Node.js code-generation flows to Rust
-- **Auth:** social login and role-based access control
+## Selected professional work
+*Private company repositories, described at a high level.*
+
+**Reporting migration: SSRS/SSAS to ClickHouse** · Rust, ClickHouse, Arrow, SQL Server
+- Migrating five report families from MDX cubes and stored procedures to ClickHouse-backed APIs
+- Traced report measures to their source columns and documented the mappings
+- Diagnosed cross-engine mismatches, such as case-sensitive filters silently dropping rows
+
+**Operational data migration: SQL Server to TiKV** · Rust, TiKV
+- Designed document schemas, key layouts and CRUD API specs for three business modules
+- Worked through secondary indexes, ID generation and concurrent-write safety
+- Identified legacy defects so they weren't carried into the new system
+
+**Distributed data and performance** · Rust, Elasticsearch, Polars, Arrow
+- Worked on multi-threaded TiKV to Elasticsearch replication
+- Worked on a CSV pipeline processing about 9 million records
+- Worked on migrating a Java code generator to Rust
+
+**Integrations** · Social login, RBAC, Plivo
+- Worked on authentication, access control and a predictive-dialer integration
 
 ## Open source
 - [authora-gnome](https://github.com/NIRAV-PATEL-15/authora-gnome): offline 2FA authenticator for GNOME, with an AES-256-GCM encrypted vault
@@ -18,7 +32,9 @@ Associate Software Engineer at Inventyv Software Services. I work on Rust backen
 ## Stack
 **Languages:** Rust, TypeScript, JavaScript, SQL
 
-**Data:** TiKV, TiDB, Elasticsearch, Couchbase, Polars, Apache Arrow
+**Backend:** Axum, Tokio, Node.js
+
+**Data:** ClickHouse, TiKV, TiDB, SQL Server, Elasticsearch, Couchbase, Polars, Apache Arrow
 
 **Messaging and APIs:** Kafka, gRPC, REST
 
