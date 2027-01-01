@@ -3,7 +3,6 @@
 Associate Software Engineer at Inventyv Software Services. I work on Rust backend services, data pipelines and storage synchronisation.
 
 ## Selected professional work
-*Private company repositories, described at a high level.*
 
 **Reporting migration: SSRS/SSAS to ClickHouse** · Rust, ClickHouse, Arrow, SQL Server
 - Migrating five report families from MDX cubes and stored procedures to ClickHouse-backed APIs
